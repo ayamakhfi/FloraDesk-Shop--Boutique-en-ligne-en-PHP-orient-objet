@@ -1,0 +1,27 @@
+{
+  "name": "floradesk-shop--boutique-en-ligne-en-php-orient-objet",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+     "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayamakhfi/FloraDesk-Shop--Boutique-en-ligne-en-PHP-orient-objet.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ayamakhfi/FloraDesk-Shop--Boutique-en-ligne-en-PHP-orient-objet/issues"
+  },
+  "homepage": "https://github.com/ayamakhfi/FloraDesk-Shop--Boutique-en-ligne-en-PHP-orient-objet#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
